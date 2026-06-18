@@ -1,0 +1,12 @@
+[package]
+name = "solar_about"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "solar_about"
+path = "src/lib.rs"
+crate-type = ["staticlib"]
+
+[dependencies]
+solar_std = { path = "../../libs/solar_std" }
